@@ -1,0 +1,35 @@
+# Local workspaces, source images, registration outputs, and preferences
+Dataset/
+Projects/
+*.irproj/
+.workbench-*.json
+artifacts/
+versions/
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.csv
+*.npy
+*.npz
+*.log
+
+# Local configuration and credentials
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Build and test products
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+build/
+dist/
+*.spec
+*.egg-info/
+assets/workbench.ico

@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "thin-section-registration-workbench"
+version = "1.1.0"
+description = "Local multi-angle thin-section registration and inspection workbench"
+license = {file = "LICENSE"}
+requires-python = ">=3.10"
+dependencies = ["numpy==2.2.6", "opencv-python-headless==4.13.0.92", "PySide6-Essentials==6.8.3"]
+
+[project.scripts]
+thin-section-workbench = "thinreg.app:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.setuptools.packages.find]
+include = ["thinreg*"]
